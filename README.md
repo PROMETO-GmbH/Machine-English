@@ -56,7 +56,7 @@ T: Target       Für wen ist die Ausgabe bestimmt?
 
 ---
 
-## Für alle, die bereits gute Prompts schreiben: Die 7 Profi-Tipps
+## Für alle, die bereits gute Prompts schreiben: Die 8 Profi-Tipps
 
 Wer AIM und CRAFT bereits beherrscht, findet hier den nächsten Hebel. Diese sieben Zusätze lassen sich an **jeden** bestehenden Prompt anhängen: sie verändern nicht die Frage, sondern die Art, wie die KI denkt.
 
@@ -69,6 +69,7 @@ Wer AIM und CRAFT bereits beherrscht, findet hier den nächsten Hebel. Diese sie
 | **5** | *„Nenne die 3 häufigsten Fehler in dieser Situation und wie man sie vermeidet."* | Lernen aus Anti-Mustern, bevor sie entstehen |
 | **6** | *„Spiele den Advocatus Diaboli: Warum könnte dieser Ansatz komplett falsch sein?"* | Stresstesting vor der Entscheidung |
 | **7** | *„Was wäre der unkonventionellste, aber potenziell effektivste Weg? Jenseits offensichtlicher Lösungen."* | Durchbricht konventionelle Denkmuster |
+| **8** | *„Widersprich mir, wenn ich falsch liege, behalte diese Haltung bei, solange ich kein neues Argument bringe."* | Verhindert, dass die KI zum Ja-Sager wird |
 
 → [Ausführliche Dokumentation mit Beispielen und Varianten](20_Templates/allgemein/profi-tipps.md)
 
