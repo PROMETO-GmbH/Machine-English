@@ -1,4 +1,4 @@
-# 7 Profi-Tipps: Promptzusätze, die alles verändern
+# 8 Profi-Tipps: Promptzusätze, die alles verändern
 
 Diese Zusätze funktionieren mit **jedem** Prompt – einfach ans Ende anhängen.
 Sie verwandeln eine solide Anfrage in eine, die die KI auf einem anderen Level arbeiten lässt.
@@ -115,6 +115,23 @@ Was wäre der unkonventionellste, aber potenziell effektivste Weg, dieses Proble
 ```
 Wenn Budget, Zeit und Ressourcen keine Rolle spielen würden: Was wäre die ideale Lösung?
 Und was davon ist in meiner echten Situation umsetzbar?
+```
+
+---
+
+### 8 · Konstruktiver Widerspruch
+**Tag:** Kritischer Sparringspartner statt Ja-Sager
+
+```
+Widersprich mir, wenn ich falsch liege, und behalte diese Haltung bei, solange ich kein neues Argument bringe.
+```
+
+**Wann einsetzen:** Bei Architektur- oder Produktentscheidungen, Strategien, Hypothesen oder Texten, bei denen Bestätigung gefährlicher ist als Kritik und du blinde Flecken frühzeitig aufdecken willst.
+**Was passiert:** Die KI gibt nicht vorschnell nach, sondern hält gegen, fordert Annahmen heraus und zwingt dich dazu, deine Position mit belastbaren Argumenten zu untermauern.
+
+**Variante:**
+```
+Prüfe meine Argumentation auf Denkfehler und Schwachstellen. Widersprich mir klar und direkt, wo meine Logik nicht trägt, und lass dich erst überzeugen, wenn ich ein stichhaltiges Gegenargument liefere.
 ```
 
 ---
