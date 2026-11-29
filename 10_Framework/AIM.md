@@ -85,17 +85,17 @@ mit einem Produktionsleiter. Das Skript soll:
 
 ---
 
-## CRAFT vs. AIM – Wann welches Framework?
+## CRAFT vs. AIM vs. WORK – Wann welches Framework?
 
-| Kriterium | CRAFT | AIM |
-|-----------|-------|-----|
-| Aufgaben-Komplexität | Hoch | Mittel |
-| Benötigte Zeit zum Formulieren | 5–10 Min. | 2–5 Min. |
-| Am besten für | Strategiepapiere, Kampagnen, komplexe Analysen | Rollenspiele, Simulationen, fokussierte Outputs |
-| Stärke | Maximale Präzision durch 5 Dimensionen | Schnelle Fokussierung auf Kern-Szenario |
-| Schwäche | Kann bei einfachen Aufgaben überdimensioniert sein | Weniger Kontrolle über Format und Stil |
+| Kriterium | CRAFT | AIM | WORK |
+|-----------|-------|-----|------|
+| Aufgaben-Komplexität | Hoch | Mittel | Mittel bis hoch |
+| Benötigte Zeit zum Formulieren | 5–10 Min. | 2–5 Min. | 5–10 Min. |
+| Am besten für | Strategiepapiere, Kampagnen, komplexe Analysen | Rollenspiele, Simulationen, fokussierte Outputs | Freigabefähige Ergebnisse, wiederkehrende Arbeitsaufträge, Zuarbeiten Dritter |
+| Stärke | Maximale Präzision durch 5 Dimensionen | Schnelle Fokussierung auf Kern-Szenario | Klare Abnahmekriterien, nachvollziehbarer Geschäftsgrund |
+| Schwäche | Kann bei einfachen Aufgaben überdimensioniert sein | Weniger Kontrolle über Format und Stil | Ohne klares Abnahmekriterium wirkungslos |
 
-**Empfehlung:** Starte mit AIM für schnelle Aufgaben. Nutze CRAFT, wenn das Ergebnis präsentiert werden soll oder hohe Qualitätsanforderungen bestehen.
+**Empfehlung:** Starte mit AIM für schnelle Aufgaben. Nutze CRAFT, wenn das Ergebnis präsentiert werden soll oder hohe Qualitätsanforderungen bestehen. Nutze [WORK](WORK.md), wenn das Ergebnis von jemand anderem abgenommen oder weiterverwendet wird und daher eine eindeutige Definition von „fertig" braucht.
 
 ---
 

@@ -20,11 +20,11 @@ Dieses Repository ist Ausdruck dieser Haltung: ein offenes Framework, das Führu
 
 Machine English ist die Fähigkeit, KI-Systeme präzise, effektiv und reproduzierbar anzuleiten. Die meisten Menschen nutzen KI wie eine Suchmaschine: mit kurzen, vagen Eingaben und entsprechend mittelmäßigen Ergebnissen. Machine English ist der Weg heraus.
 
-**Zur Entstehung:** Dieses Framework ist inspiriert von Konzepten und Diskussionen, die in der weltweiten KI-Community öffentlich geführt werden, von Anthropic, OpenAI, Google DeepMind und unabhängigen Forschern. PROMETO hat diese Ansätze aufgegriffen, strukturiert, auf den deutschsprachigen Business-Kontext übertragen und um eigene Methoden erweitert. CRAFT und AIM sind die Startpunkte dieser Arbeit.
+**Zur Entstehung:** Dieses Framework ist inspiriert von Konzepten und Diskussionen, die in der weltweiten KI-Community öffentlich geführt werden, von Anthropic, OpenAI, Google DeepMind und unabhängigen Forschern. PROMETO hat diese Ansätze aufgegriffen, strukturiert, auf den deutschsprachigen Business-Kontext übertragen und um eigene Methoden erweitert. CRAFT, AIM und WORK sind die Ergebnisse dieser Arbeit.
 
 ---
 
-## Die zwei Kern-Methoden
+## Die drei Kern-Methoden
 
 ### AIM: Der Einstieg
 
@@ -56,9 +56,24 @@ T: Target       Für wen ist die Ausgabe bestimmt?
 
 ---
 
+### WORK: Die Beauftragung
+
+> Das englische Wort *to work* bedeutet auch: einen Auftrag erledigen, eine Leistung erbringen. Diese Methode behandelt die KI wie einen Dienstleister oder ein neues Teammitglied: vier Elemente, mit denen das Ergebnis klar abnehmbar wird.
+
+```
+W: Who/What    Welche Rolle und Funktion hat die KI in diesem Auftrag?
+O: Objective   Warum wird der Auftrag erteilt, welche Wirkung soll er haben?
+R: Rules       Welche technischen, stilistischen oder inhaltlichen Grenzen gelten?
+K: Key Results Woran lässt sich messen, dass der Auftrag sein Ziel erreicht hat?
+```
+
+→ [Vollständige WORK-Dokumentation](10_Framework/WORK.md)
+
+---
+
 ## Für alle, die bereits gute Prompts schreiben: Die 8 Profi-Tipps
 
-Wer AIM und CRAFT bereits beherrscht, findet hier den nächsten Hebel. Diese sieben Zusätze lassen sich an **jeden** bestehenden Prompt anhängen: sie verändern nicht die Frage, sondern die Art, wie die KI denkt.
+Wer AIM, CRAFT und WORK bereits beherrscht, findet hier den nächsten Hebel. Diese sieben Zusätze lassen sich an **jeden** bestehenden Prompt anhängen: sie verändern nicht die Frage, sondern die Art, wie die KI denkt.
 
 | # | Zusatz | Wirkung |
 |---|--------|---------|
@@ -77,14 +92,14 @@ Wer AIM und CRAFT bereits beherrscht, findet hier den nächsten Hebel. Diese sie
 
 ## Das Level-System
 
-Machine English ist wie jede Sprache: Man beginnt mit einfachen Sätzen und entwickelt mit der Zeit ein Gespür für Nuancen, Struktur und Wirkung. Der Unterschied zu natürlichen Sprachen ist, dass der Einstieg auf Expertenniveau hier nicht Jahre dauert. Wer AIM oder CRAFT konsequent anwendet, arbeitet ab dem ersten Prompt auf Level 4. Die Flüssigkeit, die echte Meisterschaft ausmacht, kommt durch Wiederholung und Reflexion.
+Machine English ist wie jede Sprache: Man beginnt mit einfachen Sätzen und entwickelt mit der Zeit ein Gespür für Nuancen, Struktur und Wirkung. Der Unterschied zu natürlichen Sprachen ist, dass der Einstieg auf Expertenniveau hier nicht Jahre dauert. Wer AIM, CRAFT oder WORK konsequent anwendet, arbeitet ab dem ersten Prompt auf Level 4. Die Flüssigkeit, die echte Meisterschaft ausmacht, kommt durch Wiederholung und Reflexion.
 
 | Level | Bezeichnung | Beschreibung |
 |-------|------------|--------------|
 | **1** | Einsteiger | Allgemeine, unspezifische Anfragen ohne Kontext |
 | **2** | Anwender | Kontextbezogen, mit konkreten Details und klarer Aufgabe |
 | **3** | Fortgeschritten | Persona + Kontext + Referenzmaterial kombiniert |
-| **4** | Experte | Systematischer Einsatz von AIM oder CRAFT |
+| **4** | Experte | Systematischer Einsatz von AIM, CRAFT oder WORK |
 
 Dieses Repository setzt direkt bei Level 4 an. Die Methoden, Templates und Übungen sind darauf ausgelegt, den Weg dorthin so kurz wie möglich zu halten.
 
